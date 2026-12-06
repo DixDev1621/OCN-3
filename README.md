@@ -36,8 +36,15 @@ The system is *instrumented* with:
    - Use the forward/reverse buttons in the lower left to step through iterations.  
    - Note changes in received power and BER display (eye diagram, Q factor, BER) with fiber length.
 ---
-## Result
+## Tabulation 
+<img width="1071" height="1016" alt="image" src="https://github.com/user-attachments/assets/f75c8c49-1dc1-4047-bc74-232bfeb6d2e4" />
 
----
+## Observation
+<img width="1917" height="1027" alt="Screenshot 2026-10-15 134136" src="https://github.com/user-attachments/assets/5bacf02d-825a-4488-a9fd-b8d07b25059f" />
+
+<img width="883" height="717" alt="Screenshot 2026-10-15 134152" src="https://github.com/user-attachments/assets/105e3702-29b6-4d9d-b59c-8528d08c0437" />
+
+## Result
+The OptiPerformer software was successfully used to simulate the fiber optic communication system. The eye diagram was observed using the BER Analyzer, and the received optical power, Max Q Factor, and Min BER were analyzed for different fiber lengths. It was observed that as fiber length increases, signal degradation increases, received power decreases, and the quality of signal reception generally reduces.
 
 
